@@ -1,20 +1,20 @@
 {
-  "name": "interegular",
-  "package": "interegular",
-  "version": "1.0.0",
-  "title": "مكتبة interegular — مكتبة interegular للغة APL للغة APL",
-  "description": "مكتبة interegular للغة APL. كلمات عربية للغة APL تلف حزمة interegular.",
-  "entry": "interegular_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "interegular"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "interegular"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-interegular"
+ "name": "interegular",
+ "package": "interegular",
+ "version": "1.0.0",
+ "title": "مكتبة interegular للغة APL",
+ "description": "مكتبة interegular للغة APL. كلمات عربية للغة APL تلف حزمة interegular.",
+ "entry": "interegular_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "interegular"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "interegular"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-interegular"
 }
