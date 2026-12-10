@@ -3,7 +3,7 @@
  "package": "interegular",
  "version": "1.0.0",
  "title": "مكتبة interegular للغة APL",
- "description": "مكتبة interegular للغة APL. كلمات عربية للغة APL تلف حزمة interegular.",
+ "description": "فحص تقاطع التعبيرات النمطية بأسماء عربية: تحويل الأنماط إلى آلات حالات.",
  "entry": "interegular_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
